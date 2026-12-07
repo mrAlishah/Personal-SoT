@@ -4,6 +4,21 @@ This user-facing log records **dated changes to the public Personal-SoT product*
 
 Entries are listed newest first. For future user-visible features, behavior changes, significant fixes, and removals, add a dated entry with **What**, **Why**, and **How to use / migrate**. Keep entries tied to actual accepted changes, not proposed work or assumptions. Earlier releases are not reconstructed here without verified evidence.
 
+## 2026-12-07 — Fixed: Plain Markdown headings
+
+**What changed**
+- Assistants are now instructed to write Markdown headings (H1–H6) without bold
+  or italic emphasis, keeping heading hierarchy and numbering.
+- Bold and italic remain available in body text. Format-owned bold section
+  labels and `correct` correction markup are unchanged.
+
+**Why**
+- Headings are already visually distinct; extra emphasis inside them adds noise.
+
+**How to use / migrate**
+No action is needed beyond importing the released update. In an open chat, run
+`@do:sot` to reload the instructions.
+
 ## 2026-10-16 — Improved: Private user-owned workspace updates
 
 **What changed**
