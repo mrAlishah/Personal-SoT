@@ -54,6 +54,12 @@ Normal chat uses the host/client's native presentation and formatting by default
 
 Canonical formats are bounded deltas over this baseline. Activation of one format must not suppress unrelated host-native formatting or broaden the scope of another format.
 
+Use Markdown heading syntax itself for heading emphasis.
+Do not wrap heading text in redundant bold or italic
+markers, regardless of the active response format.
+Preserve literal markers only when required by verbatim
+source content.
+
 ## composition
 
 Lower-priority defaults establish a base set; explicit `@fmt` and `@no:fmt` operations apply afterward in source order. Genuine incompatibility must be surfaced or resolved explicitly.

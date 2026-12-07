@@ -15,6 +15,7 @@ Profiles are intentionally not enumerated here. Their runtime identity is the ex
 ```text
 yaml                 → workspace/presentation/formats/yaml.md
 md                   → workspace/presentation/formats/md.md
+obsidian             → workspace/presentation/formats/obsidian.md
 eli5                 → workspace/presentation/formats/eli5.md
 vocab                → workspace/presentation/formats/vocab.md
 concept              → workspace/presentation/formats/concept.md

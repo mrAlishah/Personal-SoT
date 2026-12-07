@@ -18,6 +18,8 @@ Suffix formats such as `concept` and `vocab` are appended after the body.
 
 - use valid Markdown headings, paragraphs, lists, tables, blockquotes, and fenced code blocks where useful;
 - keep heading hierarchy coherent for both short and long responses;
+- use heading syntax itself for heading emphasis: do not wrap heading text in bold or italic markers such as `**...**` or `*...*`; render `## ۱. رنگ استاندارد سیم‌ها`, not `## **۱. رنگ استاندارد سیم‌ها**`;
+- preserve literal emphasis markers in a heading only when they are part of exact source/verbatim text that must not be normalized;
 - preserve code and command formatting exactly when relevant;
 - prefer readable Markdown structure over HTML;
 - do not wrap the entire document in one Markdown code fence by default, because that breaks nested code fences and direct Obsidian rendering;

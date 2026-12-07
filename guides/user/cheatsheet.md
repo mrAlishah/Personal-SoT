@@ -72,8 +72,19 @@ tech/learn
 Formats:
 
 ~~~text
-yaml md eli5 vocab concept mental learn compare cheatsheet correct
+yaml md obsidian eli5 vocab concept mental learn compare cheatsheet correct
 ~~~
+
+Obsidian export:
+
+~~~text
+@fmt:yaml
+@fmt:obsidian
+
+<request>
+~~~
+
+Use `obsidian` for a portable vault-ready body, including Markdown fallbacks for material host-only interactive UI.
 
 Tones:
 
@@ -298,6 +309,18 @@ New-chat snapshot:
 @run:chat/snapshot
 @param:focus=[current state, decisions, unresolved work, next step]
 ~~~
+
+## 7. Obsidian export with visuals
+
+~~~text
+@fmt:yaml
+@fmt:obsidian
+
+Explain the system with useful diagrams or images when they materially help.
+Keep the exported note complete even if the chat also shows interactive UI.
+~~~
+
+For generated/chat-only images, add the real image to the vault first, then use the suggested Obsidian embed.
 
 ## Common mistakes
 
