@@ -135,6 +135,9 @@ Do not fabricate unavailable time precision. If only a reliable date is availabl
 yaml + md
 → frontmatter + Markdown document
 
+yaml + obsidian
+→ frontmatter + Obsidian-ready portable Markdown body
+
 yaml + vocab
 → frontmatter + answer + vocabulary appendix
 
@@ -142,4 +145,4 @@ yaml + concept
 → frontmatter + answer + concept appendix
 ```
 
-It MUST NOT convert `vocab`, `concept`, `compare`, or other formats into YAML records.
+It MUST NOT convert `vocab`, `concept`, `compare`, `obsidian`, or other formats into YAML records.
